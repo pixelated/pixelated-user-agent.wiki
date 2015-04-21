@@ -19,7 +19,7 @@ Which? How?!
 ------
 
 * Official certificate
-    * If the Web interface of your LEAP Provider loads on your browser without warnings, then your provider probably bought an Official SSL CA. No need for additional parameters for Pixelated. Just run and have fun!
+    * If the Web interface of your LEAP Provider loads on your browser without warnings, then your provider probably bought a certificate signed by an official SSL CA. No need for additional parameters for Pixelated. Just run and have fun!
 * Self signed
     * Self signed certificates will give browser warnings, but this is not a problem. The point is that we now need to check them manually. You can either ask for the provider to give a CA or [download it using your browser!](http://superuser.com/questions/97201/how-to-save-a-remote-server-ssl-certificate-locally-as-a-file)
     * Please note that you have to be careful when doing this to make sure that you are using the right certificate. If you trust on a wrong certificate your connection could be subject to a [man-in-the-middle attack](https://en.wikipedia.org/wiki/Man-in-the-middle_attack).
