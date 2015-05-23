@@ -29,3 +29,12 @@ Ubuntu 14.04:
 sudo apt-get install npm
 ```
 
+Compass
+==========
+Used to compile resources on web-ui.
+
+Ubuntu 14.04:
+```
+sudo apt-get install ruby-full
+sudo gem install compass
+```
