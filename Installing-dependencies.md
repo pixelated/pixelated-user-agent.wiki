@@ -7,6 +7,8 @@ Those are descriptions, links and commands that can help solving and understandi
 Sources packages
 =======================
 Those source-packages are needed for building python dependencies and virtualenv creation.
+
+Ubuntu 14.04
 ```
 sudo apt-get install python-virtualenv python-dev libffi-dev libsqlite3-dev libssl-dev
 ```
