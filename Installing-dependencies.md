@@ -4,6 +4,13 @@ Manual install only
 If you got here after trying to install with install-pixelated.sh this means that your are trying to install using the manual method. Automatic method involves using Vagrant as described on README.md.
 Those are descriptions, links and commands that can help solving and understanding missing dependencies.
 
+Sources packages
+=======================
+Those source-packages are needed for building python dependencies and virtualenv creation.
+```
+sudo apt-get install python-virtualenv python-dev libffi-dev libsqlite3-dev libssl-dev
+```
+
 NodeJS
 =========
 Node is used to build the front-end (web-ui folder).
