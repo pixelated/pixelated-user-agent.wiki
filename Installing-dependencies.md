@@ -6,10 +6,26 @@ Those are descriptions, links and commands that can help solving and understandi
 
 NodeJS
 =========
+Node is used to build the front-end (web-ui folder).
+
 There are two good guides on the web: [here](https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-an-ubuntu-14-04-server) and [here](https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager)
+
 Remember that on Ubuntu there is another package on the command node and thus you have to manually add nodejs as node to your PATH or just symlink it:
-Ubuntu:
-'''
+
+Ubuntu 14.04:
+```
 sudo apt-get install nodejs
 sudo ln -s /usr/bin/nodejs /usr/bin/node
-'''
+```
+
+NPM
+========
+Also used on front-end build.
+
+For other OS, see [here](https://docs.npmjs.com/getting-started/installing-node).
+
+Ubuntu 14.04:
+```
+sudo apt-get install npm
+```
+
