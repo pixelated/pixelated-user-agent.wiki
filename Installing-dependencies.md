@@ -8,7 +8,7 @@ Sources packages
 =======================
 Those source-packages are needed for building python dependencies and virtualenv creation.
 
-Ubuntu 14.04
+Ubuntu 14.04 / Debian 8.0
 ```
 sudo apt-get install python-virtualenv python-dev libffi-dev libsqlite3-dev libssl-dev
 ```
@@ -21,7 +21,7 @@ There are two good guides on the web: [here](https://www.digitalocean.com/commun
 
 Remember that on Ubuntu there is another package on the command node and thus you have to manually add nodejs as node to your PATH or just symlink it:
 
-Ubuntu 14.04:
+Ubuntu 14.04 / Debian 8.0:
 ```
 sudo apt-get install nodejs
 sudo ln -s /usr/bin/nodejs /usr/bin/node
@@ -46,4 +46,9 @@ Ubuntu 14.04:
 ```
 sudo apt-get install ruby-full
 sudo gem install compass
+```
+
+Debian 8.0:
+```
+sudo apt-get install ruby-compass
 ```
