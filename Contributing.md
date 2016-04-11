@@ -13,7 +13,16 @@ In order to check code whithout this rule, run pep8 with --ignore:
 ```
 pep8 <source-folder> --ignore=E501
 ```
+
 ### Javascript
+We use jshint  for code checking
+```
+npm install jshint
+```
+To run it, from the web-ui folder:
+```
+./go jshint
+```
 
 ## Communication
 ### IRC
