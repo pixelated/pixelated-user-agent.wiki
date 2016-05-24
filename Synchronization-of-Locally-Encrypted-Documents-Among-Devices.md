@@ -16,34 +16,40 @@ Soledad makes an encrypted communication between server and client possible (onl
 
 The sync process starts with [soledad.sync()](https://github.com/pixelated/soledad/blob/develop/client/src/leap/soledad/client/api.py#L677)
  
-**(1)** client acquires knowledge about server state via [http GET](https://github.com/leapcode/soledad/blob/develop/client/src/leap/soledad/client/sqlcipher.py#L526)
+1. Client acquires knowledge about server state via [http GET](https://github.com/leapcode/soledad/blob/develop/client/src/leap/soledad/client/sqlcipher.py#L526)
 
-**(2)** client sends its documents to the server via [http POST](https://github.com/leapcode/soledad/blob/develop/client/src/leap/soledad/client/http_target/send.py#L42) (one or multiple requests)
+2. Client sends its documents to the server via [http POST](https://github.com/leapcode/soledad/blob/develop/client/src/leap/soledad/client/http_target/send.py#L42) (one or multiple requests)
 
-  (2.1) [encrypt](https://github.com/leapcode/soledad/blob/develop/client/src/leap/soledad/client/http_target/send.py#L102) asynchronously
-  (2.2) store in temp sync db 
-  (2.3) upload sequentially
+  2.1 [encrypt](https://github.com/leapcode/soledad/blob/develop/client/src/leap/soledad/client/http_target/send.py#L102) asynchronously
+  2.2 store in temp sync db
 
-**(3)** client downloads documents from the server is a series of concurrent POSTS, insert sequentially * on local client db (SQLite)
-https://github.com/leapcode/soledad/blob/develop/client/src/leap/soledad/client/http_target/fetch.py#L67
-  (3.1) download concurrently
-  (3.2) store in temp sync db 
-  (3.3) decrypt asynchronously
-  (3.4) insert sequentially in local client db (SQLite)
+  2.3 upload sequentially
 
-* It is essential that all the uploads and downloads are sequential: documents must be added in order. The download happens in parallel, but then locally they are added sequentially to the local db.
+3. client [downloads documents](https://github.com/leapcode/soledad/blob/develop/client/src/leap/soledad/client/http_target/fetch.py#L74) from the server is a series of concurrent POSTS, insert sequentially on local client db (SQLite)
 
-**(4)** client records its new state on the server via http PUT 
+  3.1 download concurrently 
 
-### Example
-For the [login](https://github.com/pixelated/pixelated-user-agent/blob/master/service/pixelated/adapter/mailstore/leap_mailstore.py#L265)
+  3.2 store in temp sync db   
 
-    `yield SoledadMailAdaptor().create_msg(self.soledad, message)`
-     --> The SoledadMalAdapter is called, and takes over (creating an new mail and encripts).
+  3.3 decrypt asynchronously
+
+  3.4 insert sequentially in local client db (SQLite)
+
+  It is essential that all the uploads and downloads are sequential: documents must be added in order. The   download happens in parallel, but then locally they are added sequentially to the local db.
+
+4. Client records its new state on the server via http PUT 
+
+### Example for the [login](https://github.com/pixelated/pixelated-user-agent/blob/master/service/pixelated/adapter/mailstore/leap_mailstore.py#L265)
+
+`yield SoledadMailAdaptor().create_msg(self.soledad, message)`
+ 
+--> The SoledadMalAdapter is called, and takes over (creating an new mail and encripts).
+
+## DB
 
 There are two databases, again one on the server side and one on the user client (most of the time, it will be the web interface, which represents the user-agent, the local database provides a new encryption layer for the data through SQLCipher.
 
 ![](https://raw.githubusercontent.com/pixelated/website/master/assets/images/pixelated-user-agent.png)
 
-**HINT:**
-Please click [here](https://leap.se/en/docs/design/soledad) to get more detailed information, about the soledad service itself. Or check out the soledad repository on [github](https://github.com/pixelated/soledad).
+## Further Information
+Please checkout the soledad repository on [github](https://github.com/pixelated/soledad) or find the original soledad documentation [here] (https://leap.se/en/docs/design/soledad).
