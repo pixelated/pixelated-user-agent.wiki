@@ -14,7 +14,8 @@ Soledad makes an encrypted communication between server and client possible (onl
 
 ## Phases of sync with the soledad service in pixelated
 
-The sync process starts with [soledad.sync()](https://github.com/pixelated/soledad/blob/develop/client/src/leap/soledad/client/api.py#L677) 
+The sync process starts with [soledad.sync()](https://github.com/pixelated/soledad/blob/develop/client/src/leap/soledad/client/api.py#L677)
+ 
 **(1)** client acquires knowledge about server state via [http GET](https://github.com/leapcode/soledad/blob/develop/client/src/leap/soledad/client/sqlcipher.py#L526)
 
 **(2)** client sends its documents to the server via [http POST](https://github.com/leapcode/soledad/blob/develop/client/src/leap/soledad/client/http_target/send.py#L42) (one or multiple requests)
