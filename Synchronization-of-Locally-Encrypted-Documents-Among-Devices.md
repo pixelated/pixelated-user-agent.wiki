@@ -10,6 +10,8 @@ Soledad makes an encrypted communication between server and client possible (onl
 * when you **login** (manual sync)
 * at every **ENCRYPT_LOOP_PERIOD seconds** (if there is something to sync!)
 
+**Note:** After the [LEAP mail](https://github.com/leapcode/leap_mail) process started there are no opportunities to trigger a manual sync again. 
+
 ## Phases of sync with the soledad service in pixelated
 
 The sync process starts with [soledad.sync()](https://github.com/pixelated/soledad/blob/develop/client/src/leap/soledad/client/api.py#L677)
