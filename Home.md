@@ -1,5 +1,7 @@
 Welcome to the pixelated-user-agent wiki!
 
+![Pixelated Technical Architecture](https://pixelated-project.org/assets/images/pixelated-user-agent.png)
+
 Here's a couple of starting points if you want to take a tour in the code of the Pixelated User-Agent:
 * [JS Architecture](https://github.com/pixelated/pixelated-user-agent/wiki/JS-Architecture)
 * [CSS Architecture](https://github.com/pixelated/pixelated-user-agent/wiki/CSS-Architecture)
