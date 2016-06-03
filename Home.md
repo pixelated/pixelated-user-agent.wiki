@@ -1,4 +1,4 @@
-Welcome to the pixelated-user-agent wiki!
+Welcome to the Pixelated User-Agent wiki!
 
 ![Pixelated Technical Architecture](https://pixelated-project.org/assets/images/pixelated-user-agent.png)
 
