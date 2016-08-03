@@ -8,7 +8,7 @@ In pixelated/application.py, functions _start_in_multi_user_mode and start_user_
 
 ### Used ###
 
-1. service/pixelated/resources/contacts_resource.py: ContactsResource.render_GET:
+1. service/pixelated/resources/contacts_resource.py: [ContactsResource.render_GET](https://github.com/pixelated/pixelated-user-agent/blob/28341464bf5dd3d9a2600a2cf8a08ee411cf848c/service/pixelated/resources/contacts_resource.py#L30):
 
         d = deferToThread(lambda: _search_engine.contacts(query))
 
