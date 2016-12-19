@@ -10,3 +10,4 @@ With the Client installed, the most common operations are really simple. From th
 After pulling the updates from Transifex, you might see differences pointed by git. You should review and commit these changes.
 
 *Important:* since the Transifex Client uses api calls to communicate with Transifex, you need a Transifex account to use it.
+You also need to configure the `~/.transifexrc`file. See the template [Client Configuration] (https://docs.transifex.com/client/client-configuration) 
