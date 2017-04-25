@@ -13,8 +13,10 @@ Why did we choose to follow this approach?
 
 We separated this feature in two different flows: setting a backup account and recovering the account.
 
-### Backup account flow
+### Set up backup account flow
 
-![Backup account flow diagram](https://github.com/pixelated/pixelated-user-agent/blob/master/service/diagrams/backup_account.png)
+![Set up backup account flow diagram](https://github.com/pixelated/pixelated-user-agent/blob/master/service/diagrams/backup_account.png)
 
-### Account recovery flow
+### Recover the account flow
+
+![Forgot password flow diagram](https://github.com/pixelated/pixelated-user-agent/blob/master/service/diagrams/forgot_password.png)
