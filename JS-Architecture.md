@@ -1,5 +1,3 @@
-# JS Architecture
-
 ## JS Framework
 
 The Framework driving the user agent is [Flight](https://flightjs.github.io/), which is "a lightweight, component-based JavaScript framework that maps behavior to DOM nodes". Flight is in itself pretty lightweight in the sense that it isn't very opinionated, except for separation of concerns:
