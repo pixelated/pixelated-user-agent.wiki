@@ -1,3 +1,5 @@
+![Account Recovery Feature](https://github.com/pixelated/pixelated-user-agent/blob/master/doc/images/account-recovery.gif)
+
 The Pixelated team started an implementation of account recovery based on various usability tests, target personas, and technical and security feasibility. Collaboration with both users and Leap members led us to design the approach detailed below. 
 
 ## Feature
