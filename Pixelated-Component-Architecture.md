@@ -22,6 +22,16 @@ The 'Provider' is based on the [Leap](https://leap.se/) platform.  The Provider 
 
 The Client consists of the following components - 
 
-'Pixelated User Agent' - this is the webapp component 
-'Bitmask Client' - this is mainly responsible as a mediator between the user-agent & the 'server'
+'Pixelated User Agent' - this is the webapp component that is written in [FlightJS](https://flightjs.github.io), which is the older web framework and the newer components written in React.
+'Bitmask Client' - this is mainly responsible as a mediator between the user-agent & the 'server' and as such responsible for handling requests from the user-agent.  It is essentially _stateless_ in nature and doesn't maintain anything like a user 'session'. 
+
+In terms of dependencies, the user-agent is dependent on the bitmask-client and in-turn with `soledad-client` library for its operation.  This dependency on the soledad-client is for interactions with the local SQLCipher storage and also the interactions with the `soledad-server`.
+
+## Who maintains the user's session and user details? 
+This part is handled by the `webapp` or the `leap_web` part of the code base, who's basic goal is to offer a stateful-session based HTTP interface for update of the user details including account details, secrets(password, recovery-code) and basically account management as a responsibility.
+
+# Component Diagram
+![Component Diagram](https://github.com/pixelated/pixelated-user-agent/blob/master/doc/images/Pixelated%20-%20Component%20Architecture.jpg)
+
+The flow of an email in this diagram is from left to right - 
 
