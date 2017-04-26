@@ -45,11 +45,9 @@ Like the mails, the _secrets_ file is also synchronized between the server and t
 ## Flow of control when logging in and reading the email
 1. User arrives at the Pixelated user-agent website's login page.
 2. Enter the username/password - 
-   2.1 This username/password combination is then subject to a [Secure Remote Password](https://en.wikipedia.org/wiki/Secure_Remote_Password_protocol) based handshake and authentication mechanism. This involves the `bitmask-client` talking to the `leap_web` component and negotiating the user's credentials and finally coming up with a [token](https://leap.se/en/docs/design/bonafide#session) that is used to validate each HTTP request.
+   2.1 This username/password combination is then subject to a [Secure Remote Password](https://en.wikipedia.org/wiki/Secure_Remote_Password_protocol) based handshake and authentication mechanism. This involves the `bitmask-client` talking to the `leap_web` component and negotiating the user's credentials and finally coming up with a [token and salt](https://leap.se/en/docs/design/bonafide#session) that is used to validate each HTTP request.
    2.2 Depending the request, we now delegate the request to `bitmask-client` (and to `soledad-client`) or to `leap_web`.
-
-
-
+3. Every request from now on is subject to the user's `SRP` session being valid (valid token & salt).
 
 
 __
