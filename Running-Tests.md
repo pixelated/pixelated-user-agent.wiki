@@ -12,7 +12,7 @@ If you want to understand and run each one separately, follow this page:
 
 **What we test with it**: Here we are independently testing functions of python code, in an isolated way. Each function has at least one test to assure that it will keep working during the software life cycle, but usually one test is not enough to validate all the branches of a function.
 
-**How to run it**: ```make unit_tests_py```
+**How to run them**: ```make unit_tests_py```
 
 **Libraries**: 
 - [Trial](https://twistedmatrix.com/trac/wiki/TwistedTrial)
@@ -25,7 +25,7 @@ If you want to understand and run each one separately, follow this page:
 
 **Path**: https://github.com/pixelated/pixelated-user-agent/tree/master/web-ui/test/spec
 
-**What we test with it**: Here we are independently testing functions of javascript code that is using [FlightJs Framework](https://flightjs.github.io/).
+**What we test with it**: Here we are independently testing functions of javascript code that are using [FlightJs Framework](https://flightjs.github.io/).
 
 **Libraries**: 
  - [Jasmine](https://jasmine.github.io/)
@@ -34,14 +34,14 @@ If you want to understand and run each one separately, follow this page:
 ### React
 **Path**: The unit tests are inside each component folder in this path https://github.com/pixelated/pixelated-user-agent/tree/master/web-ui/src
 
-**What we test with it**: Here we are independently testing functions of javascript code that is using [React Framework](https://facebook.github.io/react/). Each component has its own unit test file.
+**What we test with it**: Here we are independently testing functions of javascript code that are using [React Framework](https://facebook.github.io/react/). Each component has its own unit test file.
 
 **Libraries**: 
 - [Mocha](https://mochajs.org/)
 - [Enzyme](http://airbnb.io/enzyme/)
 - [Expect](https://github.com/mjackson/expect)
 
-**How to run it**: To run both, flightjs and react: ```make unit_tests_js```
+**How to run them**: To run both, flightjs and react: ```make unit_tests_js```
 
 # Integration 
 
@@ -51,7 +51,7 @@ If you want to understand and run each one separately, follow this page:
 
 **What we test with it**: we validate the integration between python components.
 
-**How to run it**: ```make integration_tests_py```
+**How to run them**: ```make integration_tests_py```
 
 **Libraries**: 
 - [Trial](https://twistedmatrix.com/trac/wiki/TwistedTrial)
@@ -62,7 +62,7 @@ If you want to understand and run each one separately, follow this page:
 
 **What we test with it**: we validate the integration between js components. We have this kind of test only for the code that is using React.
 
-**How to run it**: It is ran with the unit tests: ```make unit_tests_js```
+**How to run them**: It is ran with the unit tests: ```make unit_tests_js```
 
 **Libraries**: 
 - [Mocha](https://mochajs.org/)
@@ -83,7 +83,7 @@ Part of these tests exercises the functionalities running the application agains
 
 The other part runs against an "up and running" application. For this one you should have a instance of pixelated running. This part we run using the @smoke tag.
 
-**How to run it**:
+**How to run them**:
 ```
 vagrant up
 vagrant ssh
@@ -102,9 +102,9 @@ cd /vagrant
 
 **Path**: https://github.com/pixelated/puppet-pixelated/tree/master/files/functional-tests
 
-Inside each provider we also have functional testes running hourly by chrontab. These tests are in the puppet-pixelated repository. They validate the funcionalities stability during the application execution.
+Inside each provider we also have functional testes running hourly by chrontab. These tests are in the puppet-pixelated repository. They validate the functionality's stability during the application execution.
 
-**How to run it**:
+**How to run them**:
 Inside the provider run 
  
 ```INVITE_CODE_ENABLED=true /usr/bin/mk-job pixelated-functional-tests /usr/local/bin/behave --stop --tags @staging --tags ~@wip --no-capture -k /srv/leap/tests_custom/functional-tests/```
