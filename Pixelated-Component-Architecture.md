@@ -33,5 +33,11 @@ This part is handled by the `webapp` or the `leap_web` part of the code base, wh
 # Component Diagram
 ![Component Diagram](https://github.com/pixelated/pixelated-user-agent/blob/master/doc/images/Pixelated%20-%20Component%20Architecture.jpg)
 
-The flow of an email in this diagram is from left to right - 
+The flow of an incoming email in this diagram is from left to right.  The only time when the email remains 'unencrypted' briefly is when its received from the external service by __Postfix__ and put on the disk.  The `LeapMX` service is responsible for polling the disk and immediately encrypt the user's email using the user's public key thats fetched from the `Nickserver`.
+
+From this point onwards, the email remains encrypted.  It can only be decrypted once the user authenticates by logging in and allowing the on-the-fly decryption in-memory and inside the user's authenticated session of the emails that are either present in the local `SQLCipher` database i.e. they have already been downloaded to the local storage or are fetched from the `soledad-server` to be stored locally for fast access.
+
+
+
+
 
