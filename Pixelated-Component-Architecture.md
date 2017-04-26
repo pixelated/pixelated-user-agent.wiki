@@ -37,7 +37,19 @@ The flow of an incoming email in this diagram is from left to right.  The only t
 
 From this point onwards, the email remains encrypted.  It can only be decrypted once the user authenticates by logging in and allowing the on-the-fly decryption in-memory and inside the user's authenticated session of the emails that are either present in the local `SQLCipher` database i.e. they have already been downloaded to the local storage or are fetched from the `soledad-server` to be stored locally for fast access.
 
+## Concept of Secrets
+Every user has a file called a _secrets_ file that is basically a CouchDB document, that contains the `private key` of the user which has been encrypted with the user's password or the recovery-code.  This is so that only the user, after authenticating, can unlock their private key, which then allows the user to fetch and view the emails.
+
+Like the mails, the _secrets_ file is also synchronized between the server and the client(s) and is revisioned like a regular database document.
+
+## Flow of control when logging in and reading the email
+1. User arrives at the Pixelated user-agent website's login page.
+2. Enter the username/password - 
+   2.1 This username/password combination is then subject to a [Secure Remote Password](https://en.wikipedia.org/wiki/Secure_Remote_Password_protocol) based handshake and authentication mechanism. This involves the `bitmask-client` talking to the `leap_web` component and negotiating the user's credentials and finally coming up with a [token](https://leap.se/en/docs/design/bonafide#session) that is used to validate each HTTP request.
+   2.2 Depending the request, we now delegate the request to `bitmask-client` (and to `soledad-client`) or to `leap_web`.
 
 
 
 
+
+__
