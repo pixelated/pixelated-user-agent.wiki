@@ -18,6 +18,8 @@ The 'Provider' is based on the [Leap](https://leap.se/) platform.  The Provider 
  	- The client is tied to a SQLCipher database which is a flavor of SQLite providing encryption capabilities.
  	- The server is tied to a CouchDB database.
 
+## Client
+
 The Client consists of the following components - 
 
 'Pixelated User Agent' - this is the webapp component 
