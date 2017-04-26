@@ -1,6 +1,6 @@
 In order to follow the [test pyramid](https://martinfowler.com/bliki/TestPyramid.html), this code are implementing some levels of tests. 
 
-If you want to run all the tests using just one command (except smoke_tests), you can use: ```make test_all```.
+If you want to run all the tests using just one command (except smoke_tests), you can use ```make test_all```.
 
 If you want to understand and run each one separately, follow this page:
 
