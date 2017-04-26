@@ -1,4 +1,8 @@
-In order to follow the [test pyramid](https://martinfowler.com/bliki/TestPyramid.html), this code are implementing some levels of tests:
+In order to follow the [test pyramid](https://martinfowler.com/bliki/TestPyramid.html), this code are implementing some levels of tests. 
+
+If you want to run all the tests using just one command (except smoke_tests), you can use: ```make test_all```.
+
+If you want to understand and run each one separately, follow this page:
 
 # Unit
 
@@ -90,6 +94,10 @@ cd /vagrant
 
 **To run the smoke funcional tests**: ```make smoke_tests provider=<your provider domain>```
 
+**Libraries**: 
+- [behave](https://pythonhosted.org/behave/)
+- [selenium](http://docs.seleniumhq.org/)
+
 ## Functional Tests on puppet-pixelated repository
 
 **Path**: https://github.com/pixelated/puppet-pixelated/tree/master/files/functional-tests
@@ -104,8 +112,3 @@ Inside the provider run
 **Libraries**: 
 - [behave](https://pythonhosted.org/behave/)
 - [selenium](http://docs.seleniumhq.org/)
-
-
-***
-
-If you want to run all the tests using just one command (except smoke_tests), you can use: ```make test_all```
