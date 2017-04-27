@@ -1,6 +1,3 @@
-Pixelated User Agent First Steps
-================================
-
 ## First things first - get a development account
 
 In order to run the user agent, you will need an account at a Leap provider supporting mail. To do so sign up at [dev.pixelated-project.org](https://dev.pixelated-project.org/signup)
