@@ -36,4 +36,4 @@ CommonJS and ReactJS allow us to be browser independent, so we chose to run our 
 
 All necessary JS tasks are kept in `web-ui/package.json` for easy access. In short, both the FlightJS and ReactJS sections have their own compilation and testing requirements, with their respective scripts for running them. You should find everything you need in the [`package.json`](https://github.com/pixelated/pixelated-user-agent/blob/master/web-ui/package.json#L87).
 
-These can also be run from outside the `web-ui` folder with `make`. Check out the scripts for these in the [`Makefile`](https://github.com/pixelated/pixelated-user-agent/blob/master/Makefile).
+These can also be run from outside the `web-ui` folder with `make`. Check out the scripts for these in the [`Makefile`](https://github.com/pixelated/pixelated-user-agent/blob/master/Makefile) or check the [Tests documentation](https://github.com/pixelated/pixelated-user-agent/wiki/Running-Tests#js)
