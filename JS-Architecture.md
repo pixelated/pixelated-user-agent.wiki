@@ -20,6 +20,8 @@ The code is mostly structured along
 * Sandbox scripts (loaded in the iFrame sandbox)
 * Monkey Patches
 
+You can check this part of the code [here](https://github.com/pixelated/pixelated-user-agent/tree/master/web-ui/app/js).
+
 The JS is authored using AMD, which is being concatenated, compiled and minified at build time.
 
 Testing is done w/ Jasmine as test runner and matcher framework. The test structure is similar to the code.
@@ -27,6 +29,7 @@ Testing is done w/ Jasmine as test runner and matcher framework. The test struct
 ## Code structure - Login and Account Recovery Pages
 
 Here, the code structure follows that of components. Every major component has its own folder with the respective CSS, JS, and test.
+We put this part of the code in a [separated folder](https://github.com/pixelated/pixelated-user-agent/tree/master/web-ui/src) for reasons of organization.
 
 This part of the JS code makes use of CommonJS, so it's both compatible with Node and the browser. We use [Webpack](https://webpack.github.io) for bundling and minifying.
 
