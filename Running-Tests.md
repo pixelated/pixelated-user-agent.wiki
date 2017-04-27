@@ -1,4 +1,6 @@
-In order to follow the [test pyramid](https://martinfowler.com/bliki/TestPyramid.html), this project implements multiple levels of tests. 
+In order to follow the [test pyramid](https://martinfowler.com/bliki/TestPyramid.html), this project implements multiple levels of tests.
+
+We strongly recommend to run tests inside vagrant machine. You can find informations about how can you do that [here](https://github.com/pixelated/pixelated-user-agent#development).
 
 If you want to run all the tests using just one command (except smoke_tests), you can use ```make test_all```.
 
