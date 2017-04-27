@@ -6,7 +6,6 @@ Notice: This account is only for development purposes and does not allow to send
 
 
 ## Starting the agent for the first time
----
 
 The first thing you need to do is follow the instructions for [installing Pixelated for development](https://github.com/pixelated/pixelated-user-agent#development).
 
