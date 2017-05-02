@@ -20,12 +20,15 @@ More info on BEM:
 For those pages we follow the "Mobile First" approach, that is designing for the smallest screen and adapting for the big screens.
 
 Mobile:
+
 ![](https://github.com/pixelated/pixelated-user-agent/blob/master/doc/images/mobile.png)
 
 Tablets:
+
 ![](https://github.com/pixelated/pixelated-user-agent/blob/master/doc/images/tablet.png)
 
 Desktop:
+
 ![](https://github.com/pixelated/pixelated-user-agent/blob/master/doc/images/desktop.png)
 
 We are using [media queries](https://developer.mozilla.org/en-US/docs/Web/CSS/Media_Queries/Using_media_queries) to make it responsive, for example:
