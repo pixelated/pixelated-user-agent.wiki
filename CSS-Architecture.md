@@ -17,4 +17,29 @@ More info on BEM:
 
 ## Login and Account Recovery Pages
 
-For those pages we are using the "Mobile First" approach, that is designing for the smallest screen and adapting for the big screens.
+For those pages we follow the "Mobile First" approach, that is designing for the smallest screen and adapting for the big screens.
+We are using media queries to make it responsive, for example:
+
+````
+@media only screen and (min-width : 500px) {
+  form {
+    display: flex;
+    flex-direction: column;
+
+    .input-field-group, .submit-button, .link-content {
+      width: 70%;
+      align-self: center;
+    }
+  }
+}
+
+@media only screen and (min-width : 960px) {
+  .backup-email-container{
+    width: 60%;
+    max-width: 700px;
+    padding: 3em;
+    align-items: flex-start;
+    flex-direction: row;
+  }
+}
+````
