@@ -1,17 +1,6 @@
-## First things first - get a development account
-
-In order to run the user agent, you will need an account at a Leap provider supporting mail. To do so sign up at [dev.pixelated-project.org](https://dev.pixelated-project.org/signup)
-
-Notice: This account is only for development purposes and does not allow to send emails to external recipients.
-
-
 ## Starting the agent for the first time
 
 The first thing you need to do is follow the instructions for [installing Pixelated for development](https://github.com/pixelated/pixelated-user-agent#development).
-
-## Write your first mail
-
-Write a test mail to bob@try.pixelated-project.org. You can find bob's credentials here: [https://try.pixelated-project.org:8080/](https://try.pixelated-project.org:8080/)
 
 After that take some minutes to familiarize yourself with the user interface.
 
@@ -124,7 +113,7 @@ Change the color value to something else. You should be able to see the changes 
 
 The pixelated user agent is based on the reactive [FlightJS] (https://github.com/flightjs) framework and uses events as the primary way of control flow. New components are built with [ReactJS](https://facebook.github.io/react/).
 
-## The life of mail.
+## The life of mail
 
 How does that list of mails get populated? We only had look onto the JavaScript side of things, there is also the Python side for the service. When we say service we mean a python application that delivers not only the resources for the web application but also provides a REST api to access and send mails.
 
@@ -135,3 +124,4 @@ To give you a brief overview lets follow an email through the service.
 * The mail service asks the soledad querier.
 * The soledad querier fetches the mails from the soledad backend
 
+For a broader view of the architecture, keep [reading on](https://github.com/pixelated/pixelated-user-agent/wiki/Pixelated-Component-Architecture).
