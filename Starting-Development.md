@@ -92,8 +92,8 @@ Uuuups - nothing happened?? Well that is because we have to build the resources 
 
 Now refresh your browser again to see the changes in effect.
 
-Finally we would like to change the color of the highlighting. The pixleated user agent uses [SASS](http://sass-lang.com/) to make handling styles a little bit easier.
-You can find the style sheets in web-ui/app/scss/. The search-hightlight is defined in styles.scss:
+Finally we would like to change the color of the highlighting. The pixelated user agent uses [SASS](http://sass-lang.com/) to make handling styles a little bit easier.
+You can find the style sheets for the inbox in web-ui/app/scss/. The search-hightlight is defined in styles.scss:
 
 ```scss
 .search-highlight {
