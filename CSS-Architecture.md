@@ -18,7 +18,7 @@ More info on BEM:
 ## Login and Account Recovery Pages
 
 For those pages we follow the "Mobile First" approach, that is designing for the smallest screen and adapting for the big screens.
-We are using media queries to make it responsive, for example:
+We are using [media queries](https://developer.mozilla.org/en-US/docs/Web/CSS/Media_Queries/Using_media_queries) to make it responsive, for example:
 
 ````
 @media only screen and (min-width : 500px) {
