@@ -14,3 +14,7 @@ More info on BEM:
 * http://getbem.com/
 * http://vanseodesign.com/css/block-element-modifier/
 * https://mattstauffer.co/blog/organizing-css-oocss-smacss-and-bem
+
+## Login and Account Recovery Pages
+
+For those pages we are using the "Mobile First" approach, that is designing for the smallest screen and adapting for the big screens.
