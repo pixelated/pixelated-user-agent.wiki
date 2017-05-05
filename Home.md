@@ -6,7 +6,7 @@ Here's a couple of starting points if you want to take a tour in the code of the
 * [Component Architecture](https://github.com/pixelated/pixelated-user-agent/wiki/Pixelated-Component-Architecture)
 * [JS Architecture](https://github.com/pixelated/pixelated-user-agent/wiki/JS-Architecture)
 * [CSS Architecture](https://github.com/pixelated/pixelated-user-agent/wiki/CSS-Architecture)
-* [Internationalization](https://github.com/pixelated/pixelated-user-agent/wiki/Internationalization)
+* [Internationalization](https://github.com/pixelated/pixelated-user-agent/wiki/Translating-Pixelated#managing-internationalization)
 * [Here](https://github.com/pixelated/pixelated-user-agent/wiki/SOLEDAD:-Synchronization-of-Locally-Encrypted-Documents-Among-Devices) you can find out more about [SOLEDAD](https://github.com/pixelated/pixelated-user-agent/wiki/SOLEDAD:-Synchronization-of-Locally-Encrypted-Documents-Among-Devices), our layer for synchronization between the servers and the user clients (independent of where they're hosted).
 
 If you want to run the Pixelated User-Agent, here a couple of things to get you started:
