@@ -10,7 +10,7 @@ Here's a couple of starting points if you want to take a tour in the code of the
 * [Soledad](https://leap.se/en/soledad), the layer for synchronization between the servers and the user clients (independent of where they're hosted).
 
 If you want to run the Pixelated User-Agent, here a couple of things to get you started:
-* The easiest way is to install it a vagrant box. Please follow the [Getting Started Guide](https://github.com/pixelated/pixelated-user-agent/blob/master/CONTRIBUTING.md)
+* The easiest way is to install it a vagrant box. Please follow the [Getting Started Guide](https://github.com/pixelated/pixelated-user-agent#getting-started)
 * For installing it directly on your system, there's [a couple of requirements](https://github.com/pixelated/pixelated-user-agent/wiki/Installing-dependencies), but you can follow [this section of the Getting Started Guide](https://github.com/pixelated/pixelated-user-agent#option-2-pixelated-user-agent--leap-platform).
 
 
