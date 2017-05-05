@@ -88,8 +88,6 @@ Lets undo the changes in mail_item.js and instead add a span around the header.s
 ...
 ```
 
-Uuuups - nothing happened?? Well that is because we have to build the resources (that includes .hbs files) in order to make them available. We have to stop the `npm run watch` command and rerun it to capture the changes. 
-
 Now refresh your browser again to see the changes in effect.
 
 Finally we would like to change the color of the highlighting. The pixelated user agent uses [SASS](http://sass-lang.com/) to make handling styles a little bit easier.
