@@ -8,7 +8,7 @@ Anyone can contribute with Pixelated translating our user interface and making i
 
 We strongly recommend you read [Transifex User Guide](http://docs.transifex.com/) if it's the first time using this tool.
 
-## Managing translations
+## Syncing translations
 
 To sync translation files on Transifex and those versioned with the source code itself, we use [The Transifex Client](http://docs.transifex.com/client/). To get it up and running you can follow the [Client installation guide](http://docs.transifex.com/client/setup/). For more informations about, see the [Client Usage](http://docs.transifex.com/client/#client-usage).
 
@@ -21,3 +21,9 @@ With the Client installed, the most common operations are really simple. From th
 * `tx push -s` to push the source (-s) language to Transifex. Do not push translation files, always translate on Transifex
 
 After pulling the updates from Transifex, you might see differences pointed by git. You should review and commit these changes.
+
+## Managing translations
+
+For translations we are using [i18next](http://i18next.com/), a internationalization framework for browser or any other javascript environment (eg. node.js). i18next should identify the language of the host system or user preference and translate it to the used language. Fallback language is English.
+
+Therefore, to ensure all new text is translated, please make sure that the text is not hardcoded into the templates and javascript files, but is instead loaded from the respective `web-ui/app/locales/<lang>/translation.json`, which is synced through the Transifex Client (as described above). To do this, import `views/i18n` into the respective js file and use it as `i18n.t(key, options)`.
