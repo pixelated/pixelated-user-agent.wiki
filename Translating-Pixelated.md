@@ -22,8 +22,8 @@ With the Client installed, the most common operations are really simple. From th
 
 After pulling the updates from Transifex, you might see differences pointed by git. You should review and commit these changes.
 
-## Managing translations
+## Managing internationalization
 
-For translations we are using [i18next](http://i18next.com/), a internationalization framework for browser or any other javascript environment (eg. node.js). i18next should identify the language of the host system or user preference and translate it to the used language. Fallback language is English.
+For internationalization we are using [i18next](http://i18next.com/), a internationalization framework for browser or any other javascript environment (eg. node.js). i18next should identify the language of the host system or user preference and translate it to the used language. Fallback language is English.
 
 Therefore, to ensure all new text is translated, please make sure that the text is not hardcoded into the templates and javascript files, but is instead loaded from the respective `web-ui/app/locales/<lang>/translation.json`, which is synced through the Transifex Client (as described above). To do this, import `views/i18n` into the respective js file and use it as `i18n.t(key, options)`.
