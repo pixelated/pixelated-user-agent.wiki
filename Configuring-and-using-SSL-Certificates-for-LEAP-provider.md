@@ -24,3 +24,11 @@ Which? How?!
     leap cert renew dev.pixelated-project.org
     leap deploy your-node
     ```
+
+## Self-signed provider certs
+
+You might also need to add your LEAP provider ssl certificate to pixelated manually for now, with the following steps:
+
+The easiest way to get this is downloading if from https://your.provider.org/ca.crt.
+
+Rename the certificate based on your provider domain name like this `your.leapprovider.org.crt` and put it into `services/pixelated/certificates/`.
