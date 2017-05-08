@@ -4,6 +4,19 @@ We strongly recommend to run tests inside vagrant machine. You can find informat
 
 If you want to run all the tests using just one command (except smoke_tests), you can use ```make test_all```.
 
+### Running tests on your local machine
+If you want to run the tests in your host machine outside of vagrant:
+
+```
+$ pip install virtualenv
+$ cd <root/of/pixelated-user-agent>
+$ make test
+```
+
+If you want to run the tests in your IDE on your host machine outside of vagrant, there's a bug in a LEAP library that can't handle symlinks to your local GPG installation.
+To fix it, add the path to your GPG binary to your $PATH so that it is found before the symlink in `/usr/local/bin` (or similar).
+See also, [installations on native OS] (https://github.com/pixelated/pixelated-user-agent#developer-setup-on-native-os).
+
 If you want to understand and run each one separately, follow this page:
 
 # Unit
