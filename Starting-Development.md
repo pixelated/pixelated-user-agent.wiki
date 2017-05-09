@@ -108,11 +108,11 @@ It references a color variable defined in \_colors.scss
 Change the color value to something else. You should be able to see the changes as you refresh the page. If the page is not automatically updated, make sure to rerun `npm run watch`. 
 
 
-For all Python changes, you will need to kill (Ctrl-C) the server and start the pixelated user agent again.
+For all **Python changes**, you will need to kill (Ctrl-C) the server and start the pixelated user agent again.
 
-For most JavaScript or HTML changes, you will just need to reload the browser.
+For most **JavaScript** or **HTML changes**, you will just need to reload the browser.
 
-For most CSS or Handlebars templates changes, you will also need to run: $ cd /vagrant && make install_js
+For most **CSS or Handlebars templates changes**, you will also need to run: `$ cd /vagrant && make install_js`
 
 ## Next steps
 
