@@ -6,6 +6,7 @@ To run the single user mode, run the following:
 ```
 
 Then you will be asked to inform the provider url, username and password in the command prompt.
+Once that is done, you can use by browsing to http://localhost:3333, where you will be already logged in.
 
 You can also run the single user mode with a credentials file.
 
