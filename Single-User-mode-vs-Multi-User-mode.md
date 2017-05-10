@@ -1,3 +1,5 @@
+Pixelated works both in single- and multi-user modes. Single-user mode can be more practical to user's who intend to install Pixelated for their own use. However, if running Pixelated as a service to other users, you'll need the multi-user mode.
+
 ## Single User Mode
 
 To run the single user mode, run the following:
