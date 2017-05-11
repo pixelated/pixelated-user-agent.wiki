@@ -1,4 +1,4 @@
-Please ensure that you have an email user from your preferred leap provider.
+Please ensure that you have an email user from your preferred LEAP provider.
 Details for developer installations [on OSX](#on-osx) and [Debian distributions](#on-debian-distributions) are explained below.
 
 Please note that you will have to create a[virtualenv](http://python-guide-pt-br.readthedocs.io/en/latest/dev/virtualenvs/) and activate it anytime you work on a different terminal. This is done by simply running `$ source ~/.virtualenv/user-agent-venv/bin/activate` first.
