@@ -1,23 +1,42 @@
-Please ensure that you have an email user from your preferred LEAP provider.
-Details for developer installations [on OSX](#on-osx) and [Debian distributions](#on-debian-distributions) are explained below.
+Please ensure that you have an email user from your preferred LEAP provider. If you don't have access to an existing LEAP provider, you can create an account at [Bitmask mail demo provider](https://mail.bitmask.net/).
+Details for developer installations on OSX and Debian distributions are explained below.
 
-Please note that you will have to create a[virtualenv](http://python-guide-pt-br.readthedocs.io/en/latest/dev/virtualenvs/) and activate it anytime you work on a different terminal. This is done by simply running `$ source ~/.virtualenv/user-agent-venv/bin/activate` first.
+### On OSX
+First, you will need to install the following dependencies:
+ - Python 2
+ - [Virtualenv](https://virtualenv.pypa.io/en/stable/)
+ - [GPG tools](https://gpgtools.org/)
 
+1. Install dependencies (we recommend [Homebrew](https://brew.sh/))
 
- ### On OSX
+    ```
+    $ brew install rbenv openssl npm
+    ```
 
- First, you will need to install the [GPG tools](https://gpgtools.org/) for Mac.
- Then, run the following sequence of commands:
- ```bash
- $ curl https://raw.githubusercontent.com/pixelated/pixelated-user-agent/master/osx_setup.sh | sh
- $ cd pixelated-user-agent && source ~/.virtualenv/user-agent-venv/bin/activate
- ```
+2. Clone the repository
 
- ### On Debian distributions
+    ```
+    $ git clone https://github.com/pixelated/pixelated-user-agent.git
+    $ cd pixelated-user-agent
+    ```
 
- This is the setup for developers. Please run the following commands:
+3. This step will create a virtual environment and install the Pixelated User Agent. If you ever need to activate the virtual environment manually, you can use `source ~/.venvs/pixua/bin/activate`
 
- ```bash
- $ curl https://raw.githubusercontent.com/pixelated/pixelated-user-agent/master/debian_setup.sh | bash
- $ cd pixelated-user-agent && source ~/.virtualenv/user-agent-venv/bin/activate
- ```
+    ```
+    $ make install
+    ```
+
+4. This step will run the Pixelated User Agent against the Bitmask mail demo provider (or you can use your favorite LEAP provider)
+
+    ```
+    $ make run provider=mail.bitmask.net
+    ```
+
+### On Debian distributions
+
+This is the setup for developers. Please run the following commands:
+
+```bash
+$ curl https://raw.githubusercontent.com/pixelated/pixelated-user-agent/master/debian_setup.sh | bash
+$ cd pixelated-user-agent && source ~/.virtualenv/user-agent-venv/bin/activate
+```
