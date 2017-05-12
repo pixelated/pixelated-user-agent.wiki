@@ -11,14 +11,14 @@ First, you will need to install the following dependencies:
 * [Virtualenv](https://virtualenv.pypa.io/en/stable/)
 * [GPG tools](https://gpgtools.org/)
     - you can skip the generation of a new GPG key pair (but consider doing it, if you don't have one)
-* [npm](https://www.npmjs.com/)
-    - we recommend `brew install npm`
+* Other dependencies:
+    - `brew install npm openssl rbenv`
 
 
-1. Install openssl
+1. Add to your `~/.bashrc`:
 
     ```
-    $ brew install openssl
+    # needed by the pixelated-user-agent
     export LDFLAGS="-L/usr/local/opt/openssl/lib"
     export CPPFLAGS="-I/usr/local/opt/openssl/include"
     ```
