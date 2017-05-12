@@ -1,18 +1,26 @@
 Please ensure that you have an email user from your preferred LEAP provider. If you don't have access to an existing LEAP provider, you can create an account at [Bitmask mail demo provider](https://mail.bitmask.net/).
 Details for developer installations on OSX and Debian distributions are explained below.
 
-### On OSX
+## On OSX
 First, you will need to install the following dependencies:
-* [Command Line Tools for MacOS](http://osxdaily.com/2014/02/12/install-command-line-tools-mac-os-x/)
+* Command Line Tools for MacOS
+    - `xcode-select --install` should do it
 * Python 2
+    - we recommend [Homebrew](https://brew.sh/) and then run `brew install python`
 * [Pip](https://pip.pypa.io/en/stable/)
 * [Virtualenv](https://virtualenv.pypa.io/en/stable/)
 * [GPG tools](https://gpgtools.org/)
+    - you can skip the generation of a new GPG key pair (but consider doing it, if you don't have one)
+* [npm](https://www.npmjs.com/)
+    - we recommend `brew install npm`
 
-1. Install dependencies (we recommend [Homebrew](https://brew.sh/))
+
+1. Install openssl
 
     ```
-    $ brew install rbenv openssl npm
+    $ brew install openssl
+    export LDFLAGS="-L/usr/local/opt/openssl/lib"
+    export CPPFLAGS="-I/usr/local/opt/openssl/include"
     ```
 
 2. Clone the repository
@@ -34,7 +42,7 @@ First, you will need to install the following dependencies:
     $ make run provider=mail.bitmask.net
     ```
 
-### On Debian distributions
+## On Debian distributions
 
 This is the setup for developers. Please run the following commands:
 
