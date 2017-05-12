@@ -2,7 +2,8 @@ Please ensure that you have an email user from your preferred LEAP provider. If 
 Details for developer installations on OSX and Debian distributions are explained below.
 
 ## On OSX
-First, you will need to install the following dependencies:
+First, you will need to install some system-wide dependencies:
+
 * Command Line Tools for MacOS
     - `xcode-select --install` should do it
 * Python 2
@@ -11,13 +12,22 @@ First, you will need to install the following dependencies:
 * [Virtualenv](https://virtualenv.pypa.io/en/stable/)
 * [GPG tools](https://gpgtools.org/)
     - you can skip the generation of a new GPG key pair (but consider doing it, if you don't have one)
-* Other dependencies:
-    - `brew install npm openssl rbenv`
+* [npm](https://www.npmjs.com/)
+    - `brew install npm`
+* [Compass](http://compass-style.org/install/)
+    ```
+    $ gem update --system
+    $ sudo gem install -n /usr/local/bin compass
+    ```
+* openssl
+    - `brew install openssl`
 
+
+### Installation steps
 
 1. Add to your `~/.bashrc`:
 
-    ```
+    ```bash
     # needed by the pixelated-user-agent
     export LDFLAGS="-L/usr/local/opt/openssl/lib"
     export CPPFLAGS="-I/usr/local/opt/openssl/include"
