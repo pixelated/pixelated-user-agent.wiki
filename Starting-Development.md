@@ -1,8 +1,8 @@
 ## Starting the agent for the first time
 
-The first thing you need to do is follow the instructions for [installing Pixelated for development](https://github.com/pixelated/pixelated-user-agent#development). After that install [some dependencies](https://github.com/pixelated/pixelated-user-agent/wiki/Installing-dependencies).
+The first thing you need to do is follow the instructions for [installing Pixelated for development](https://github.com/pixelated/pixelated-user-agent#development).
 
-Finally take some minutes to familiarize yourself with the user interface! ☺️
+After that take some minutes to familiarize yourself with the user interface! ☺️
 
 ## Show me the code
 
