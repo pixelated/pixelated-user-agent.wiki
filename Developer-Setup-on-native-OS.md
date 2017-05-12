@@ -3,9 +3,11 @@ Details for developer installations on OSX and Debian distributions are explaine
 
 ### On OSX
 First, you will need to install the following dependencies:
- - Python 2
- - [Virtualenv](https://virtualenv.pypa.io/en/stable/)
- - [GPG tools](https://gpgtools.org/)
+* [Command Line Tools for MacOS](http://osxdaily.com/2014/02/12/install-command-line-tools-mac-os-x/)
+* Python 2
+* [Pip](https://pip.pypa.io/en/stable/)
+* [Virtualenv](https://virtualenv.pypa.io/en/stable/)
+* [GPG tools](https://gpgtools.org/)
 
 1. Install dependencies (we recommend [Homebrew](https://brew.sh/))
 
