@@ -85,7 +85,7 @@ Lets undo the changes in mail_item.js and instead add a span around the header.s
 
 ```
 ...
-        <div class="subject-and-tags">
+        <div class="mail-list-entry__item-subject">
           <span class='search-highlight'>{{ header.subject }}</span>
         </div>
 ...
