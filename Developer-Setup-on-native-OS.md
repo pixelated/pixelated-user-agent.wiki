@@ -16,7 +16,7 @@ First, you will need to install some system-wide dependencies:
     - `brew install npm`
 * [Compass](http://compass-style.org/install/)
     ```
-    $ gem update --system
+    $ sudo gem update --system
     $ sudo gem install -n /usr/local/bin compass
     ```
 * openssl
