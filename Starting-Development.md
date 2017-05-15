@@ -94,7 +94,7 @@ Lets undo the changes in mail_item.js and instead add a span around the header.s
 Now refresh your browser again to see the changes in effect.
 
 Finally we would like to change the color of the highlighting. The pixelated user agent uses [SASS](http://sass-lang.com/) to make handling styles a little bit easier.
-You can find the style sheets for the inbox in web-ui/app/scss/. The search-hightlight is defined in styles.scss:
+You can find the style sheets for the inbox in web-ui/app/scss/. The search-hightlight is defined in _others.scss:
 
 ```scss
 .search-highlight {
