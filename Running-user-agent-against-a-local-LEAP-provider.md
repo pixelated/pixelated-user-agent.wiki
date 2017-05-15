@@ -1,10 +1,8 @@
-NOTE: since this setup is running two vagrant machines on a local setup, this might need a lot of memory.
-
-Once you you've setup the local provider, you'll need to setup local certificate inside the user-agent vagrant box.
+Once you've setup the [pixelated-user-agent](https://github.com/pixelated/pixelated-user-agent/wiki/Developer-Setup-on-native-OS) and a local [LEAP provider](https://leap.se/en/docs/platform/tutorials/vagrant#2-vagrant-with-static-vagrantfile), you'll need to setup local certificates.
 
 ### Steps for local certificate setup
 
-Run `leap compile hosts` in the base directory of the platform (e.g. `vagrant`) to get an output that looks like -
+Run `leap compile hosts` in the base directory of the LEAP provider (e.g. `vagrant`) to get an output that looks like -
 
 ```
 ## environment 'local'
