@@ -107,7 +107,7 @@ cd /vagrant
 
 **To run the mocked funcional tests**: ```make functional_tests```
 
-**To run the smoke funcional tests**: ```make smoke_tests provider=<your provider domain>```
+**To run the smoke funcional tests (run against a domain that is serving Pixelated)**: ```make smoke_tests provider=<your provider domain>```
 
 **Libraries**: 
 - [behave](https://pythonhosted.org/behave/)
