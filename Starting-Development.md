@@ -39,8 +39,7 @@ Set the mailItemHtml to a fixed string like "found the subject location". The re
 Now let's make sure that all our changes in the front-end are automatically reflected on the page, by running:
 
 ```
-vagrant ssh
-cd /vagrant/web-ui
+cd pixelated-user-agent/web-ui/
 npm run watch
 ```
 
