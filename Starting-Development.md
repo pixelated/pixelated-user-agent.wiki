@@ -40,7 +40,7 @@ Now let's make sure that all our changes in the front-end are automatically refl
 
 ```
 vagrant ssh
-cd /vagrant/web-ui/
+cd /vagrant/web-ui
 npm run watch
 ```
 
