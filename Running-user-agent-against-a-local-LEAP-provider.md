@@ -1,25 +1,29 @@
 Once you've setup the [pixelated-user-agent](https://github.com/pixelated/pixelated-user-agent/wiki/Developer-Setup-on-native-OS) and a local [LEAP provider](https://leap.se/en/docs/platform/tutorials/vagrant#2-vagrant-with-static-vagrantfile), you'll need to setup local certificates.
 
-### Steps for local certificate setup
+### Configure host IP
 
-Run `leap compile hosts` in the base directory of the LEAP provider (e.g. `vagrant`) to get an output that looks like -
+Be sure you have already configured your `/etc/hosts` with the output provided by `vagrant up`. If you haven't done that yet, you can grab the output of:
 
 ```
-## environment 'local'
-10.5.5.2 local1 local1.pixelated-project.local local1.pixelated-project.local pixelated-project.local api.pixelated-project.local nicknym.pixelated-project.local
+vagrant ssh -c "cd /home/vagrant/leap/configuration && leap compile hosts"
 ```
 
-This needs to be added to the `/etc/hosts` file on the user-agent vagrant machine so that the local certificate of the provider is validated.
+It should be something like:
 
-You can get the certificate for this local provider from the following path - 
+```
+## environment 'production'
+10.0.2.15 node1 node1.example.org node1.example.org example.org api.example.org nicknym.example.org
+```
 
-`files/ca/ca.crt`
+This output should be appended to your `/etc/hosts` file.
 
-This needs to be copied to the user-agent directory so that its accessible in the `/vagrant' directory inside the user-agent vagrant box.
+### Running user-agent with local certificates
 
-Now you can use the following command to run the local user-agent code against the local vagrant provider -
+Now you can run the user agent against the local LEAP provider, passing the local certificate:
 
-`pixelated-user-agent --host 0.0.0.0 --multi-user --provider=pixelated-project.local -lc /vagrant/ca.crt`
+```
+pixelated-user-agent --host 0.0.0.0 --multi-user --provider=example.org -lc leap_platform/files/ca/ca.crt
+```
 
 
 
