@@ -51,31 +51,34 @@ The template line we removed seems to produce some more html. But where to find 
 The code snipped mentions templates.mails and in the mails declaration we see references to four files. The single.hbs is the one we are looking for, so let's open it.
 
 ```html
-<span>
+<div class="mail-list-entry__checkbox">
     <input type="checkbox" {{#if isChecked }}checked="true"{{/if}} />
-</span>
-<span>
-    <a href="/#/{{ tag }}/mail/{{ ident }}">
-        <span class="received-date">{{ header.formattedDate }}
-          {{#if attachments}}
-            <div class="attachment-indicator">
-              <i class="fa fa-paperclip"></i>
-            </div>
-          {{/if}}
-        </span>
-        <div class="from">{{#if header.from }}{{ header.from }}{{else}}{{t "you"}}{{/if}}</div>
-        <div class="subject-and-tags">
-          {{ header.subject }}
-        </div>
-        <div class="subject-and-tags">
-          <ul class="tags">
-            {{#each tagsForListView }}
-                <li class="tag" data-tag="{{this}}">{{ this }}</li>
-            {{/each }}
-          </ul>
-        </div>
-    </a>
-</span>
+</div>
+<a class="mail-list-entry__item" href="/#/{{ currentTag }}/mail/{{ ident }}">
+    <div>
+        <div class="mail-list-entry__item-from">
+            {{#if header.from }}
+                {{ header.from }}
+            {{else}}
+                {{t "you"}}
+            {{/if}}
+        </div> <!-- /.mail-list-entry__item-from -->
+
+        <span class="mail-list-entry__item-date">{{ formatDate header.date }}</span> <!-- /.mail-list-entry__item-date -->
+    </div>
+    <div>
+        <div class="mail-list-entry__item-subject">{{ header.subject }}</div>
+
+        {{#if attachments}}
+            <div class="mail-list-entry__item-attachment"><i class="fa fa-paperclip"></i></div>
+        {{/if}}
+    </div>
+    <ul class="mail-list-entry__item-tags">
+        {{#each tagsForListView }}
+            <li class="mail-list-entry__item-tags-tag" data-tag="{{this}}">{{ this }}</li>
+        {{/each }}
+    </ul> <!-- /.mail-list-entry__item-tags -->
+</a>
 ```
 
 Lets undo the changes in mail_item.js and instead add a span around the header.subject and set the class to 'search-highlight'. It should look like this:
