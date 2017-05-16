@@ -54,11 +54,11 @@ First, you will need to install some system-wide dependencies:
 
 ## On Debian distributions
 
-Install some dependencies:
+First, you will need to install some system-wide dependencies:
 
 * [Virtualenv](https://virtualenv.pypa.io/en/stable/)
+* [node](https://nodejs.org/en/download/package-manager/)
 * [npm](https://www.npmjs.com/)
-    - `sudo apt install npm`
 * [Compass](http://compass-style.org/install/)
     ```
     $ sudo gem update --system
@@ -66,3 +66,27 @@ Install some dependencies:
     ```
 * openssl
     - `sudo apt install openssl`
+
+* libffi
+    - `sudo apt install libffi6 libffi-dev`
+
+### Installation steps
+
+1. Clone the repository
+
+    ```
+    $ git clone https://github.com/pixelated/pixelated-user-agent.git
+    $ cd pixelated-user-agent
+    ```
+
+2. This step will create a virtual environment and install the Pixelated User Agent. If you ever need to activate the virtual environment manually, you can use `source ~/.venvs/pixua/bin/activate`
+
+    ```
+    $ make install
+    ```
+
+3. This step will run the Pixelated User Agent against the Bitmask mail demo provider (or you can use your favorite LEAP provider)
+
+    ```
+    $ make run provider=mail.bitmask.net
+    ```
