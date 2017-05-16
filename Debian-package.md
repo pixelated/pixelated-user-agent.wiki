@@ -1,17 +1,30 @@
-For people that just want to try the user agent, we have debian packages available in our [repository](http://packages.pixelated-project.org/debian/). To use it, you have to add it to your sources list:
+# Deprecated Pixelated debian repository
+
+Our [Pixelated debian repository](http://packages.pixelated-project.org/debian/) has been discontinued.
+Latest working packages can now be found at the [1.0_beta1 release](https://github.com/pixelated/pixelated-user-agent/releases/tag/1.0_beta1).
+
+# Installing the useragent
 
  ```shell
+cd /tmp
+wget https://github.com/pixelated/pixelated-user-agent/releases/download/1.0_beta1/pixelated-user-agent_0.6.699.gbpc8f588_all.deb 
+dpkg -i pixelated-user-agent_0.6.699.gbpc8f588_all.deb
+apt-get install -f
+```
 
- echo "deb [arch=amd64] http://packages.pixelated-project.org/debian jessie-snapshots main" > /etc/apt/sources.list.d/pixelated.list
+# Installing pixelated-server, which runs the useragent in multi-user mode as a service
 
- apt-key adv --keyserver pool.sks-keyservers.net --recv-key 287A1542472DC0E3
+Please install the useragent as shown above, then:
 
- apt-get update
-
- apt-get install pixelated-user-agent
- ```
-
- for multi-user mode, change the last line above to
  ```shell
- apt-get install pixelated-server
- ```
+wget https://github.com/pixelated/pixelated-user-agent/releases/download/1.0_beta1/pixelated-server_0.2.162.gbpba0081_all.deb
+dpkg -i pixelated-server_0.2.162.gbpba0081_all.deb
+apt-get install -f
+```
+
+# Unofficial builds
+
+Can be found at https://0xacab.org/pixelated/pixelated-user-agent (click on the download syhmbol and choose "Download Artifacts").
+
+# Build debian packages locally
+
