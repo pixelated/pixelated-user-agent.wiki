@@ -50,4 +50,4 @@ cd pixelated-user-agent
 gitlab-runner exec docker --docker-volumes "/tmp/pixelated_buildpackage/pixelated-user-agent:/tmp/docker_volume:rw" package
 ```
 
-Resulting package is located at `/tmp/pixelated_buildpackage/pixelated-user-agent/pixelated-user-agent/project-0/`.
+Resulting package is located at `/tmp/pixelated_buildpackage/pixelated-user-agent/project-0/`.
