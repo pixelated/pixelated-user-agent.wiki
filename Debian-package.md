@@ -16,7 +16,7 @@ apt-get install -f
 
 Please install the useragent as shown above, then:
 
- ```shell
+```shell
 wget https://github.com/pixelated/pixelated-user-agent/releases/download/1.0_beta1/pixelated-server_0.2.162.gbpba0081_all.deb
 dpkg -i pixelated-server_0.2.162.gbpba0081_all.deb
 apt-get install -f
@@ -28,3 +28,11 @@ Can be found at https://0xacab.org/pixelated/pixelated-user-agent (click on the 
 
 # Build debian packages locally
 
+* Install [docker](https://www.docker.com/)
+* Install [gitlab-runner](https://docs.gitlab.com/runner/#install-gitlab-runner) to run local debian package builds 
+
+```shell
+git clone https://github.com/pixelated/pixelated-user-agent.git
+cd pixelated-user-agent
+gitlab-runner exec docker --docker-volumes "/tmp/pixelated_buildpackage/pixelated-user-agent:/tmp/docker_volume:rw" package
+```
