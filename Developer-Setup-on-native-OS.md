@@ -40,11 +40,11 @@ First, you will need to install some system-wide dependencies:
     $ cd pixelated-user-agent
     ```
 
-3. This step will create a virtual environment and install the Pixelated User Agent. If you ever need to activate the virtual environment manually, you can use `source ~/.venvs/pixua/bin/activate`
-
+3. This step will create a virtual environment and install the Pixelated User Agent
     ```
     $ make install
     ```
+    If you ever need to activate the virtual environment manually, you can use `source ~/.venvs/pixua/bin/activate`
 
 4. This step will run the Pixelated User Agent against the Bitmask mail demo provider (or you can use your favorite LEAP provider)
 
@@ -79,11 +79,11 @@ First, you will need to install some system-wide dependencies:
     $ cd pixelated-user-agent
     ```
 
-2. This step will create a virtual environment and install the Pixelated User Agent. If you ever need to activate the virtual environment manually, you can use `source ~/.venvs/pixua/bin/activate`
-
+2. This step will create a virtual environment and install the Pixelated User Agent
     ```
     $ make install
     ```
+    If you ever need to activate the virtual environment manually, you can use `source ~/.venvs/pixua/bin/activate`
 
 3. This step will run the Pixelated User Agent against the Bitmask mail demo provider (or you can use your favorite LEAP provider)
 
