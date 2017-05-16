@@ -25,6 +25,19 @@ apt-get install -f
 # Unofficial builds
 
 Can be found at https://0xacab.org/pixelated/pixelated-user-agent (click on the download syhmbol and choose "Download Artifacts").
+This will download a file called `artifacts.zip` which can get extracted with:
+
+```
+unzip artifacts.zip
+```
+
+Then, you can install the useragent with:
+
+```
+dpkg -i pixelated-user-agent_..._all.deb
+apt-get install -f
+```
+
 
 # Build debian packages locally
 
