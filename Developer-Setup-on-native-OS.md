@@ -54,9 +54,15 @@ First, you will need to install some system-wide dependencies:
 
 ## On Debian distributions
 
-This is the setup for developers. Please run the following commands:
+Install some dependencies:
 
-```bash
-$ curl https://raw.githubusercontent.com/pixelated/pixelated-user-agent/master/debian_setup.sh | bash
-$ cd pixelated-user-agent && source ~/.virtualenv/user-agent-venv/bin/activate
-```
+* [Virtualenv](https://virtualenv.pypa.io/en/stable/)
+* [npm](https://www.npmjs.com/)
+    - `sudo apt install npm`
+* [Compass](http://compass-style.org/install/)
+    ```
+    $ sudo gem update --system
+    $ sudo gem install -n /usr/local/bin compass
+    ```
+* openssl
+    - `sudo apt install openssl`
