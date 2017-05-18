@@ -46,10 +46,16 @@ To build your own Debian packages from your machine, you will need to install th
 * [Docker](https://www.docker.com/)
 * [Gitlab-runner](https://docs.gitlab.com/runner/#install-gitlab-runner) to run local debian package builds 
 
+There are two packages needed for a server installation, `pixelated-user-agent` and `pixelated-server`.
+In the rare situation where you need to build the `pixpybuild` package you can do it with these instructions as well (but you really shouldn't need to).
+
+In this example we build the user-agent package, but the steps for building other packages are the same:
+
 ```shell
-git clone https://github.com/pixelated/pixelated-user-agent.git
-cd pixelated-user-agent
-gitlab-runner exec docker --docker-volumes "/tmp/pixelated_buildpackage/pixelated-user-agent:/tmp/docker_volume:rw" package
+export BUILD_PROJECT=pixelated-user-agent
+git clone https://github.com/pixelated/$(BUILD_PROJECT).git
+cd $(BUILD_PROJECT)
+gitlab-runner exec docker --docker-volumes "/tmp/pixelated_buildpackage/$(BUILD_PROJECT):/tmp/docker_volume:rw" package
 ```
 
-The resulting package will be located at `/tmp/pixelated_buildpackage/pixelated-user-agent/project-0/`.
+The resulting package will be located at `/tmp/pixelated_buildpackage/$(BUILD_PROJECT)/project-0/`.
