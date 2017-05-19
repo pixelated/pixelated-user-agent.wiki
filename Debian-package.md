@@ -24,7 +24,7 @@ apt-get install -f
 
 ## Unofficial package generation
 
-Unofficial but automatically triggered builds can be found at https://0xacab.org/pixelated/pixelated-user-agent (click on the download symbol and choose "Download Artifacts").
+Unofficial but automatically triggered builds can be found at https://0xacab.org/pixelated/pixelated-user-agent/pipelines (click on the download symbol and choose "Download Artifacts").
 This will download a file called `artifacts.zip` which can get extracted with:
 
 ```
