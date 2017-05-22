@@ -3,6 +3,8 @@
 Our [Pixelated Debian repository](http://packages.pixelated-project.org/debian/) has been discontinued.
 Latest working packages can now be found on our [release page](https://github.com/pixelated/pixelated-user-agent/releases).
 
+**NOTE:** In the steps below, the `dpkg -i ...` step is an intermediate one and might throw errors that will be resolved automatically when the `apt-get install...` step is run.  Any errors on the `apt-get install ...` step are the ones that need to be resolved manually.
+
 ## Installing the User Agent from Debian
 
  ```shell
