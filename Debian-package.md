@@ -55,9 +55,9 @@ In this example we build the user-agent package, but the steps for building othe
 
 ```shell
 export BUILD_PROJECT=pixelated-user-agent
-git clone https://github.com/pixelated/$(BUILD_PROJECT).git
-cd $(BUILD_PROJECT)
-gitlab-runner exec docker --docker-volumes "/tmp/pixelated_buildpackage/$(BUILD_PROJECT):/tmp/docker_volume:rw" package
+git clone https://github.com/pixelated/${BUILD_PROJECT}.git
+cd ${BUILD_PROJECT}
+gitlab-runner exec docker --docker-volumes "/tmp/pixelated_buildpackage/${BUILD_PROJECT}:/tmp/docker_volume:rw" package
 ```
 
-The resulting package will be located at `/tmp/pixelated_buildpackage/$(BUILD_PROJECT)/project-0/`.
+The resulting package will be located at `/tmp/pixelated_buildpackage/${BUILD_PROJECT}/project-0/`.
