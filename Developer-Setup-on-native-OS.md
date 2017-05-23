@@ -61,8 +61,7 @@ First, you will need to install some system-wide dependencies:
 * [npm](https://www.npmjs.com/)
 * [Compass](http://compass-style.org/install/)
     ```
-    $ sudo gem update --system
-    $ sudo gem install -n /usr/local/bin compass
+    $ sudo apt install ruby-compass
     ```
 * openssl
     - `sudo apt install openssl`
