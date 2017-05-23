@@ -11,7 +11,7 @@
 ~/<node-name>$ mkdir -p files/puppet/modules/custom/manifests
 ~/<node-name>$ echo '{}' > services/pixelated.json
 ~/<node-name>$ echo 'class custom { include ::pixelated}' > 
-~/<node-name>$  leap node init <node-name>
+~/<node-name>$ leap node init <node-name>
 ~/<node-name>$ leap deploy <node-name>
 ```
 
