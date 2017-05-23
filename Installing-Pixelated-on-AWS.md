@@ -2,12 +2,11 @@ List of commands to start Pixelated on AWS:
 
 ```
 leap new <node-name>
-tree <node-name>
 cd <node-name>
 leap add-user <username> --self
 leap cert ca
 leap cert csr
-vi cloud.json //here you should configure your aws credentials on cloud.json file
+vi cloud.json //here you should configure your AWS credentials on cloud.json file
 leap vm key-register
 leap vm add <node-name> services:webapp,couchdb,soledad,mx
 mkdir -p files/puppet/modules
@@ -17,7 +16,13 @@ echo '{}' > services/pixelated.json
 echo 'class custom { include ::pixelated}' > 
 leap node init <node-name>
 leap deploy <node-name>
+
 ```
+After the installation you can access Pixelated using the public IP of the machine.
+
+For example: https://xxx.xxx.xxx.xxx:8080
+
+You can obtain the public IP running `leap vm status`.
 
 References:
 * https://github.com/pixelated/pixelated-user-agent
