@@ -57,8 +57,11 @@ First, you will need to install some system-wide dependencies:
 First, you will need to install some system-wide dependencies:
 
 * [Virtualenv](https://virtualenv.pypa.io/en/stable/)
+    - `sudo apt install python-virtualenv`
 * [node](https://nodejs.org/en/download/package-manager/)
+    - `sudo apt install nodejs-legacy`    
 * [npm](https://www.npmjs.com/)
+    - `sudo apt install`
 * [Compass](http://compass-style.org/install/)
     ```
     $ sudo apt install ruby-compass
