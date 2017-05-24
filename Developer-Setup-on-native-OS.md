@@ -103,7 +103,8 @@ cd pixelated-user-agent
 ```
 make install
 ```
-    If you ever need to activate the virtual environment manually, you can use `source ~/.venvs/pixua/bin/activate`
+
+If you  need to activate the virtual environment manually, you can use `source ~/.venvs/pixua/bin/activate`
 
 3. This step will run the Pixelated User Agent against the Bitmask mail demo provider (or you can use your favorite LEAP provider)
 
