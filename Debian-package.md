@@ -54,6 +54,8 @@ curl -sSL https://get.docker.com/ | sh  # to install docker
 sudo useradd --comment 'GitLab Runner' --create-home gitlab-runner --shell /bin/bash  # adds gitlab-runner user
 ```
 
+There are more information about Gitlab-runner [here](https://docs.gitlab.com/runner/install/linux-manually.html)
+
 There are two packages needed for a server installation, `pixelated-user-agent` and `pixelated-server`.
 In the rare situation where you need to build the `pixpybuild` package you can do it with these instructions as well (but you really shouldn't need to).
 
