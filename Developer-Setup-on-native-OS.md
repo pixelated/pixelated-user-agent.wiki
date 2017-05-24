@@ -64,6 +64,9 @@ sudo apt install python-virtualenv
 
 * [node](https://nodejs.org/en/download/package-manager/)
 
+Please follow the instructions on the website.
+For Debian jessie you need to do this:
+
 ```
 curl -s https://deb.nodesource.com/gpgkey/nodesource.gpg.key | sudo apt-key add -
 sudo sh -c "echo deb https://deb.nodesource.com/node_7.x jessie main > /etc/apt/sources.list.d/nodejs.list"
