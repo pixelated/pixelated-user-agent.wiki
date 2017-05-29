@@ -1,8 +1,8 @@
 List of commands to start Pixelated on AWS:
 
 ```
-leap new <node-name>
-cd <node-name>
+leap new <domain>
+cd <domain>
 leap add-user <username> --self
 leap cert ca
 leap cert csr
