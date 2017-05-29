@@ -11,7 +11,7 @@ cd <domain>
 leap add-user <username> --self
 leap cert ca
 leap cert csr
-vi cloud.json //here you should configure your AWS credentials on cloud.json file
+vi cloud.json  # Here you should configure your AWS credentials following https://leap.se/en/docs/platform/guide/virtual-machines#configuration
 leap vm key-register
 leap vm add <node-name> services:webapp,couchdb,soledad,mx
 mkdir -p files/puppet/modules/custom/manifests
