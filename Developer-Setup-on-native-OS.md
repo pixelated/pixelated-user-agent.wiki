@@ -52,9 +52,9 @@ First, you will need to install some system-wide dependencies:
 ## On Debian distributions
 First, you will need to install some system-wide dependencies:
 
-* [Virtualenv](https://virtualenv.pypa.io/en/stable/)
+* Python 2, pip and virtualenv
     ```
-    sudo apt install python-virtualenv
+    sudo apt install python-dev python-pip python-virtualenv
     ```
 
 * [node](https://nodejs.org/en/download/package-manager/)
