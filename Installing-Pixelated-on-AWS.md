@@ -32,7 +32,7 @@ For testing purposes, you can just modify your `/etc/hosts` file with the output
 leap compile hosts
 ```
 
-After the installation you can access the LEAP webapp at https://<domain> and Pixelated https://<domain>:8080
+After the installation you can access the LEAP webapp at `https://<domain>` and Pixelated `https://<domain>:8080`
 
 
 References:
