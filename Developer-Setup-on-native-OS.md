@@ -74,7 +74,7 @@ First, you will need to install some system-wide dependencies:
 
 * openssl
     ```
-    sudo apt install openssl
+    sudo apt install openssl libssl-dev
     ```
 
 * libffi
