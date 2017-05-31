@@ -10,8 +10,11 @@ First, you will need to install some system-wide dependencies:
     - we recommend [Homebrew](https://brew.sh/) and then run `brew install python`
 * [Pip](https://pip.pypa.io/en/stable/)
 * [Virtualenv](https://virtualenv.pypa.io/en/stable/)
-* [GPG tools](https://gpgtools.org/)
-    - you can skip the generation of a new GPG key pair (but consider doing it, if you don't have one)
+* GPG versions 1.4 or 2.0
+    - run `gpg --version` to confirm the version you have installed
+    - GPG version 2.1 won't work properly
+    - if the version is 2.1 or higher, execute `brew install gpg1` and export the gpg binary, according to the Caveats section (it'd be something like `PATH="/usr/local/opt/gnupg@1.4/libexec/gpgbin:$PATH"`)
+    - we recommend creating a backup of your `~/.gnupg` prior to first use!
 * [npm](https://www.npmjs.com/)
     - `brew install npm`
 * [Compass](http://compass-style.org/install/)
