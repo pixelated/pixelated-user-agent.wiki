@@ -3,7 +3,7 @@ Details for developer installations on OSX and Debian distributions are explaine
 
 # Issues for both OSX / Linux
 
-* Currently Pixelated Useragent only works with gpg < 2.1. In particular, [new GPG keys cannot get generated using gpg 2.1](#1075)
+* Currently Pixelated User agent only works with GPG < 2.1. In particular, [new GPG keys cannot get generated using gpg 2.1](#1075)
 
 ## On OSX
 First, you will need to install some system-wide dependencies:
