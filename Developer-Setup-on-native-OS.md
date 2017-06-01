@@ -1,6 +1,10 @@
 Please ensure that you have an email user from your preferred LEAP provider. If you don't have access to an existing LEAP provider, you can create an account at [Bitmask mail demo provider](https://mail.bitmask.net/).
 Details for developer installations on OSX and Debian distributions are explained below.
 
+# Issues for both OSX / Linux
+
+* Currently Pixelated Useragent only works with gpg < 2.1. In particular, [new GPG keys cannot get generated using gpg 2.1](#1075)
+
 ## On OSX
 First, you will need to install some system-wide dependencies:
 
