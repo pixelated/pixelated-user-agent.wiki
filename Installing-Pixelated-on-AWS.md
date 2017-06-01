@@ -37,6 +37,24 @@ Add `cloud.json` with your AWS credentials to bootstrap an ec2 instance. See the
 vi cloud.json  # Here you should configure your AWS credentials
 ```
 
+```json
+{
+  "my_aws": {
+    "api": "aws",
+    "vendor": "aws",
+    "auth": {
+      "region": "us-west-2",
+      "aws_access_key_id": "xxxx my key id xxxx",
+      "aws_secret_access_key": "xxxx my access key xxxx"
+    },
+    "default_image": "ami-98e114f8",
+    "default_options": {
+      "InstanceType": "t2.small"
+    }
+  }
+}
+```
+
 # Create virtual machine and deploy
 
 ```
