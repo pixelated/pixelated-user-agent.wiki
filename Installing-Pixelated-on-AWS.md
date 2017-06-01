@@ -5,6 +5,10 @@ To install a LEAP Provider with Pixelated in the cloud (currently only AWS is su
 
 For the impatient, here's a list of commands to start Pixelated on AWS.
 
+# Precondition
+
+You should have [leap command line](https://leap.se/en/docs/platform/tutorials/quick-start#prepare-your-workstation) installed
+
 # Configure your provider
 
 ```
