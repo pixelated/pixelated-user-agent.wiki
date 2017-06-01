@@ -11,23 +11,20 @@ You should have [leap command line](https://leap.se/en/docs/platform/tutorials/q
 
 # Configure your provider
 
-```
-leap new <domain>
-cd <domain>
-leap add-user <username> --self
-leap cert ca
-leap cert csr
-```
+- leap new `<domain>`
+- cd `<domain>`
+- leap add-user `<username>` --self
+- leap cert ca
+- leap cert csr
+
 
 # Add Pixelated to provider config
 
+- mkdir -p files/puppet/modules/custom/manifests
+- git clone https://github.com/pixelated/puppet-pixelated.git files/puppet/modules/pixelated
+- echo '{}' > services/pixelated.json
+- echo 'class custom { include ::pixelated}' > files/puppet/modules/custom/manifests/init.pp
 
-```
-mkdir -p files/puppet/modules/custom/manifests
-git clone https://github.com/pixelated/puppet-pixelated.git files/puppet/modules/pixelated
-echo '{}' > services/pixelated.json
-echo 'class custom { include ::pixelated}' > files/puppet/modules/custom/manifests/init.pp
-```
 
 # Configure AWS access
 
@@ -57,13 +54,12 @@ vi cloud.json  # Here you should configure your AWS credentials
 
 # Create virtual machine and deploy
 
-```
-leap vm key-register
-leap vm add <node-name> services:webapp,couchdb,soledad,mx
-leap node init <node-name>
-leap deploy
-leap test
-```
+- leap vm key-register
+- leap vm add `<node-name>` services:webapp,couchdb,soledad,mx  :coffee: :clock10:
+- leap node init `<node-name>`
+- leap deploy :coffee: :clock10:
+- leap test
+
 
 # Set up DNS
 
@@ -76,7 +72,7 @@ leap compile hosts
 
 After the installation you can access the LEAP webapp at `https://<domain>` and Pixelated `https://<domain>:8080`
 
-Please be aware that until you setup proper DNS you will not be able to recieve mail from external domains !
+Please be aware that until you setup proper DNS you will not be able to receive mail from external domains !
 
 # References
 
