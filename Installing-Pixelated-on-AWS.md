@@ -55,9 +55,9 @@ vi cloud.json  # Here you should configure your AWS credentials
 # Create virtual machine and deploy
 
 - leap vm key-register
-- leap vm add `<node-name>` services:webapp,couchdb,soledad,mx  :coffee: :clock10:
+- leap vm add `<node-name>` services:webapp,couchdb,soledad,mx  (:coffee: :clock10:)
 - leap node init `<node-name>`
-- leap deploy :coffee: :clock10:
+- leap deploy (:coffee: :clock10:)
 - leap test
 
 
