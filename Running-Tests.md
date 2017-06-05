@@ -2,7 +2,10 @@ In order to follow the [test pyramid](https://martinfowler.com/bliki/TestPyramid
 
 We strongly recommend to run tests inside vagrant machine. You can find informations about how can you do that [here](https://github.com/pixelated/pixelated-user-agent#development).
 
-If you want to run all the tests using just one command (except smoke_tests), you can use ```make test_all```.
+If you want to run all the tests using just one command (except smoke_tests), you can use:
+```
+make test_all
+```
 
 ### Running tests on your local machine
 If you want to run the tests in your host machine outside of vagrant:
